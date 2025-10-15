@@ -1,0 +1,3 @@
+/Users/zaharii/Work_projects/nulp/test/git_test1/cmake-build-debug/CMakeFiles/git_test1.dir
+/Users/zaharii/Work_projects/nulp/test/git_test1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/zaharii/Work_projects/nulp/test/git_test1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
